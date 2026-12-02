@@ -1,7 +1,7 @@
 # Samy Gamal Isakhron — Psychology & Mental Wellbeing
 
 ## Current deliverable
-A bilingual (English/Arabic) responsive static preview. Open index.html in a browser. Use the header language switcher; the preference is stored locally in the browser. The footer's Admin demo opens an in-memory dashboard with clearly fictional data, filters, a chart, and demo CSV import/export. The booking form validates required fields, privacy consent, and Cairo-local dates. With the professional WhatsApp number configured, it opens a prefilled WhatsApp draft; the visitor must review and tap Send in WhatsApp. The site itself does not submit or save bookings.
+A bilingual (English/Arabic) responsive static preview. Open index.html in a browser. Use the header language switcher; the preference is stored locally in the browser. No Admin dashboard is included in the public site. The booking form validates required fields, privacy consent, and Cairo-local dates. It opens a prefilled WhatsApp draft; the visitor must review and tap Send in WhatsApp. The site itself does not submit or save bookings.
 
 ## Project files
 - index.html — public portfolio and interactive demo UI.
@@ -12,7 +12,7 @@ A bilingual (English/Arabic) responsive static preview. Open index.html in a bro
 - robots.txt and sitemap.xml — static placeholder SEO files. Replace the relative sitemap URL with the deployed canonical URL.
 
 ## Safety and scope
-This is not a production booking system or secure dashboard. It has no server, database, authentication, server-side authorization, request persistence, real statistics, real availability, or Microsoft sync. The CSV buttons only import/export the demo client rows in volatile browser memory, and should only be used with the provided fictional format. No real client data should be entered, imported, stored, or uploaded. Admin is a front-end demo and is not private. All biography, qualifications, methods, specialties, experience, contacts, services, fees, languages, and public impact statistics still need Samy's review and approval. The interface contains no invented qualifications or client metrics.
+This is not a production booking system. It has no server, database, authentication, server-side authorization, request persistence, real statistics, real availability, or Microsoft sync. No Admin interface is included; a private owner dashboard requires server-side authentication and authorization. The CSV files are schema/demo templates only and are not used by the public website. Do not upload real client information. All biography, qualifications, methods, specialties, experience, contacts, services, fees, languages, and public impact statistics still need Samy's review and approval. The interface contains no invented qualifications or client metrics.
 
 ## Local use and cost
 Open index.html directly; no package install, build, account, or runtime cost is needed for this preview. It uses Google Fonts when online and falls back to system fonts if offline. Static hosting may offer a free tier, but no host, domain, or plan has been selected; check the provider's current storage, bandwidth, and commercial-use limits before relying on it. Custom domains generally have a recurring registrar cost. There is currently no ongoing service fee from this prototype.
