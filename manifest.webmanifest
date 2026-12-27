@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Samy Gamal Isakhron",
+  "short_name": "Samy Profile",
+  "description": "الموقع المهني للصحة النفسية والاستشارات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#256D85",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
