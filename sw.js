@@ -1,6 +1,6 @@
-const CACHE_NAME = 'samy-pwa-shell-v1';
+const CACHE_NAME = 'samy-pwa-shell-brand-v2';
 const SCOPE_URL = self.registration.scope;
-const SHELL = [SCOPE_URL, new URL('index.html', SCOPE_URL).href, new URL('manifest.webmanifest', SCOPE_URL).href, new URL('icon.svg', SCOPE_URL).href];
+const SHELL = [SCOPE_URL, new URL('index.html', SCOPE_URL).href, new URL('manifest.webmanifest', SCOPE_URL).href, new URL('icon.svg', SCOPE_URL).href, new URL('brand-logo.svg', SCOPE_URL).href];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)));
